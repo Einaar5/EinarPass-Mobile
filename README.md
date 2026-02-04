@@ -111,6 +111,13 @@ Ankara, Türkiye 🇹🇷
 Bu proje eğitim ve kişisel gelişim amaçlıdır.
 </p>
 
+<p> Android için apk indirme linki</p>
+<p>
+👉 <a href="https://expo.dev/accounts/einarr5/projects/einar-pass/builds/1b28980f-a405-407c-af61-6fa48865bc76" target="_blank">
+Android APK İndir
+</a>
+</p>
+
 <p align="center">
   <b>“Security is not a feature, it's a mindset.”</b>
 </p>
